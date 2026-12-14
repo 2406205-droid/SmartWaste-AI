@@ -24,6 +24,17 @@ Dataset: https://universe.roboflow.com/polygence-project/trashnet-a-set-of-annot
 
 License: CC BY 4.0
 
+### Dataset Distribution
+
+The dataset was divided into training, validation and testing subsets.
+
+- Training images: 1,757
+- Testing images: 264
+- Training annotations: 1,757
+- Number of classes: 6
+
+The dataset contains annotated waste images for object detection.
+
 ### Waste Categories
 1. Cardboard
 2. Glass
@@ -52,6 +63,12 @@ Evaluation results on the test dataset:
 | Recall | 86.10% |
 | mAP@50 | 93.00% |
 | mAP@50-95 | 78.80% |
+
+### Manual Testing Observation
+
+The application was also tested using six separate unseen images representing the six waste categories. Two images were correctly classified, while four were misclassified.
+
+This observation indicates that the model's performance on unfamiliar real-world images can differ from its evaluation performance on the prepared test dataset. Further dataset improvements are required to improve generalization.
 
 ## 7. Application Features
 - Upload an image.
